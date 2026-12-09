@@ -1,20 +1,20 @@
 {
-  "name": "abxpkg",
-  "package": "abxpkg",
-  "version": "1.0.0",
-  "title": "مكتبة abxpkg — مكتبة abxpkg للغة APL للغة APL",
-  "description": "مكتبة abxpkg للغة APL. كلمات عربية للغة APL تلف حزمة abxpkg.",
-  "entry": "abxpkg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "abxpkg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "abxpkg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-abxpkg"
+ "name": "abxpkg",
+ "package": "abxpkg",
+ "version": "1.0.0",
+ "title": "مكتبة abxpkg للغة APL",
+ "description": "مكتبة abxpkg للغة APL. كلمات عربية للغة APL تلف حزمة abxpkg.",
+ "entry": "abxpkg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "abxpkg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "abxpkg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-abxpkg"
 }
